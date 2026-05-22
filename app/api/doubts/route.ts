@@ -1,4 +1,4 @@
-import { db } from "@/db";
+import { db } from "@/configs/db";
 import { bookmarksTable, doubtTagsTable, doubtsTable, likesTable, repliesTable, membershipsTable, classroomsTable, tagsTable, usersTable, notificationsTable } from "@/configs/schema";
 import { categorizeDoubt } from "@/lib/ai/categorizer";
 import { and, eq, desc, inArray, isNull, or, not, sql } from "drizzle-orm";
